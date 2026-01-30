@@ -1,0 +1,42 @@
+body {
+    background-color: #44aee3;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    color: #ac6af8;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.demo-section {
+    grid-column: span 2;
+}
+
+button {
+    background-color: #5cc7df;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
